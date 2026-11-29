@@ -1,4 +1,4 @@
-import profileImage from "../../../profile-photo-grey-sweater.jpeg";
+import profileImage from "../../../assets/profile-photo.webp";
 import { useLanguage } from "../../i18n/LanguageContext";
 
 export function About() {
