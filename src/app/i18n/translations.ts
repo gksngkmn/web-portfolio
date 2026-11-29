@@ -3,8 +3,8 @@ import type { Language } from "./Language";
 export type TranslationDictionary = Record<string, string>;
 
 const tr: TranslationDictionary = {
-  "meta.title": "Göksun Gökmen | Bilgisayar Mühendisliği Portföyü",
-  "meta.description": "Web, mobil, yapay zekâ ve sistem projeleri geliştiren bilgisayar mühendisliği öğrencisi Göksun Gökmen'in portföyü.",
+  "meta.title": "Göksun Gökmen | Yazılım Geliştirici Portföyü",
+  "meta.description": "Web, mobil, yapay zekâ ve sistem projeleri geliştiren yazılım geliştirici Göksun Gökmen'in portföyü.",
   "nav.about": "Hakkımda",
   "nav.skills": "Yetenekler",
   "nav.experience": "Deneyim",
@@ -14,10 +14,10 @@ const tr: TranslationDictionary = {
   "nav.open": "Navigasyon menüsünü aç",
   "nav.close": "Navigasyon menüsünü kapat",
   "language.selection": "Dil seçimi",
-  "hero.status": "Bilgisayar Mühendisliği Öğrencisi · İş birliklerine açık",
+  "hero.status": "Yazılım Geliştirici · İş birliklerine açık",
   "hero.typing.web": "web geliştirici.",
   "hero.typing.robotics": "robotik meraklısı.",
-  "hero.typing.student": "bilgisayar mühendisliği öğrencisi.",
+  "hero.typing.student": "full-stack geliştirici.",
   "hero.summary": "Hareket eden, düşünen veya web üzerinde çalışan ürünler geliştiriyorum. Özgün dijital çözümler oluşturmaya odaklanan dördüncü sınıf bilgisayar mühendisliği öğrencisiyim.",
   "hero.projects": "Projelerimi gör",
   "hero.scroll": "KAYDIR",
@@ -122,10 +122,10 @@ const tr: TranslationDictionary = {
 };
 
 const en: TranslationDictionary = {
-  "meta.title": "Göksun Gökmen | Computer Engineering Portfolio",
-  "meta.description": "Portfolio of Göksun Gökmen, a computer engineering student building web, mobile, AI, and systems projects.",
+  "meta.title": "Göksun Gökmen | Software Developer Portfolio",
+  "meta.description": "Portfolio of Göksun Gökmen, a software developer building web, mobile, AI, and systems projects.",
   "nav.about": "About", "nav.skills": "Skills", "nav.experience": "Experience", "nav.projects": "Projects", "nav.contact": "Contact", "nav.sayHi": "Say hi →", "nav.open": "Open navigation menu", "nav.close": "Close navigation menu", "language.selection": "Language selection",
-  "hero.status": "Computer Engineering Student · Open to collaborations", "hero.typing.web": "web developer.", "hero.typing.robotics": "robotics tinkerer.", "hero.typing.student": "computer engineering student.", "hero.summary": "Building things that move, think, or run on the web. Fourth-year computer engineering student focused on structuring custom digital solutions.", "hero.projects": "See my projects", "hero.scroll": "SCROLL",
+  "hero.status": "Software Developer · Open to collaborations", "hero.typing.web": "web developer.", "hero.typing.robotics": "robotics tinkerer.", "hero.typing.student": "full-stack developer.", "hero.summary": "Building things that move, think, or run on the web. Fourth-year computer engineering student focused on structuring custom digital solutions.", "hero.projects": "See my projects", "hero.scroll": "SCROLL",
   "about.eyebrow": "01 — ABOUT ME", "about.title": "Architecting my own order,", "about.titleAccent": "building my own standards.", "about.p1": "I'm Göksun. I am a fourth-year Computer Engineering student at Istanbul Health and Technology University.", "about.p2": "On the software side, I build tailored web applications, explore security dynamics, and integrate structural systems to engineer solutions with a distinct perspective.", "about.welcome": "Welcome to my digital workspace!", "about.year": "4th year", "about.location": "Istanbul, Türkiye", "about.university": "Istanbul Health and Technology University", "about.role": "Project Developer", "about.collab": "Open to collabs",
   "skills.eyebrow": "02 — SKILLS", "skills.title": "Tools I build with.", "skills.subtitle": "Technologies shaped by projects, coursework, and hands-on experience.", "skills.proficient": "Proficient", "skills.working-knowledge": "Working Knowledge", "skills.exploring": "Exploring", "skills.hint.proficient": "Build independently", "skills.hint.working-knowledge": "Used in projects", "skills.hint.exploring": "Currently learning",
   "experience.eyebrow": "03 — EXPERIENCE", "experience.title": "Where I’ve contributed.", "experience.role.0": "Software Intern", "experience.date.0": "August 2026", "experience.responsibility.0.0": "Built the Intern Tracking System web application end to end as a full-stack developer.", "experience.responsibility.0.1": "Developed a mini R&D project: a Raspberry Pi based QR code generator connected to the tracking system.", "experience.role.1": "Software Engineering Intern", "experience.date.1": "Jul 16, 2025 — Aug 26, 2025", "experience.responsibility.1.0": "Developed a C++ GUI for ROS 2-based autonomous systems by rewriting an existing Python interface with Qt and adding new features.", "experience.responsibility.1.1": "Annotated computer-vision datasets with CVAT and prepared training data for machine-learning models.",
