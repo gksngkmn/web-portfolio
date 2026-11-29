@@ -5,21 +5,21 @@ import { Skill } from "../models/Skill";
 import { SkillGroup } from "../models/SkillGroup";
 import { Experience } from "../models/Experience";
 import { PortfolioCatalog } from "../services/PortfolioCatalog";
-import productLogin from "../../assets/projects/product-order-management/login.png";
-import productManager from "../../assets/projects/product-order-management/manager-panel-blurred.png";
-import productCustomers from "../../assets/projects/product-order-management/customer-list-blurred.png";
-import financeDashboard from "../../assets/projects/finance-app/dashboard-cropped.png";
-import financeForecasting from "../../assets/projects/finance-app/forecasting-cropped.png";
-import financeReports from "../../assets/projects/finance-app/reports-cropped.png";
-import chatbotResponse from "../../assets/projects/unity-chatbot/chat-response.png";
-import astroWelcome from "../../assets/projects/astrorush/welcome.jpg";
-import astroAbout from "../../assets/projects/astrorush/about.jpg";
-import productCover from "../../assets/projects/covers/product-order-management.png";
-import financeCover from "../../assets/projects/covers/finance-app.png";
-import chatbotCover from "../../assets/projects/covers/unity-chatbot.png";
-import astroCover from "../../assets/projects/covers/astrorush.png";
-import compilerCover from "../../assets/projects/covers/two-pass-compiler-dark.png";
-import compilerOriginal from "../../assets/projects/two-pass-compiler/original-clean.png";
+import productLogin from "../../assets/projects/product-order-management/login.webp";
+import productManager from "../../assets/projects/product-order-management/manager-panel-blurred.webp";
+import productCustomers from "../../assets/projects/product-order-management/customer-list-blurred.webp";
+import financeDashboard from "../../assets/projects/finance-app/dashboard-cropped.webp";
+import financeForecasting from "../../assets/projects/finance-app/forecasting-cropped.webp";
+import financeReports from "../../assets/projects/finance-app/reports-cropped.webp";
+import chatbotResponse from "../../assets/projects/unity-chatbot/chat-response.webp";
+import astroWelcome from "../../assets/projects/astrorush/welcome.webp";
+import astroAbout from "../../assets/projects/astrorush/about.webp";
+import productCover from "../../assets/projects/covers/product-order-management.webp";
+import financeCover from "../../assets/projects/covers/finance-app.webp";
+import chatbotCover from "../../assets/projects/covers/unity-chatbot.webp";
+import astroCover from "../../assets/projects/covers/astrorush.webp";
+import compilerCover from "../../assets/projects/covers/two-pass-compiler-dark.webp";
+import compilerOriginal from "../../assets/projects/two-pass-compiler/original-clean.webp";
 
 export const NAV_ITEMS = [
   { id: "about", translationKey: "nav.about" },
