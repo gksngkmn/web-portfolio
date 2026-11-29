@@ -119,6 +119,18 @@ export const SKILL_GROUPS = Object.freeze([
 
 export const EXPERIENCES = Object.freeze([
   new Experience({
+    company: "Samsun Büyükşehir Belediyesi — Bilgi İşlem Dairesi Başkanlığı",
+    role: "Software Intern",
+    startDate: "Aug 2026",
+    endDate: "Aug 2026",
+    companyUrl: "https://www.samsun.bel.tr/",
+    responsibilities: [
+      "Built the Intern Tracking System web application end to end as a full-stack developer.",
+      "Developed a mini R&D project: a Raspberry Pi based QR code generator connected to the tracking system.",
+    ],
+    technologies: ["PHP", "Full-Stack", "Raspberry Pi", "QR Code"],
+  }),
+  new Experience({
     company: "Kuartis Technology",
     role: "Software Engineering Intern",
     startDate: "Jul 16, 2025",

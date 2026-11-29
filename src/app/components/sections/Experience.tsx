@@ -19,7 +19,7 @@ export function Experience() {
         <div className="relative">
           <div aria-hidden="true" style={{ position: "absolute", left: "0.35rem", top: "0.5rem", bottom: "0.5rem", width: "1px", background: "linear-gradient(#7cffd4, #b57bff)" }} />
           {EXPERIENCES.map((experience, experienceIndex) => (
-            <article key={`${experience.company}-${experience.startDate}`} className="relative pl-10">
+            <article key={`${experience.company}-${experience.startDate}`} className="relative pl-10 mb-8 last:mb-0">
               <div aria-hidden="true" style={{ position: "absolute", left: 0, top: "0.35rem", width: "0.75rem", height: "0.75rem", borderRadius: "50%", background: "#7cffd4", boxShadow: "0 0 18px rgba(124,255,212,0.55)" }} />
               <div style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: "20px", padding: "clamp(1.4rem, 4vw, 2rem)" }}>
                 <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-5">
