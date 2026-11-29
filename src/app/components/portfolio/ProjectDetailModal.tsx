@@ -131,10 +131,10 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
 
         {isLightboxOpen && (
           <div className="project-lightbox" role="dialog" aria-modal="true" aria-label={t("projects.gallery")} onMouseDown={() => setIsLightboxOpen(false)}>
-            <button type="button" className="project-lightbox-close" onClick={() => setIsLightboxOpen(false)} aria-label={t("projects.closeImage")}>
-              <X size={21} />
-            </button>
             <div className="project-lightbox-content" onMouseDown={(event) => event.stopPropagation()}>
+              <button type="button" className="project-lightbox-close" onClick={() => setIsLightboxOpen(false)} aria-label={t("projects.closeImage")}>
+                <X size={20} />
+              </button>
               <img src={project.gallery[activeImage]} alt={`${title} — ${t("projects.image")} ${activeImage + 1}`} />
               {hasMultipleImages && (
                 <>
