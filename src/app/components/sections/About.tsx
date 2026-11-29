@@ -1,4 +1,4 @@
-import profileImage from "../../../assets/profile-photo.jpg";
+import profileImage from "../../../profile-photo-grey-sweater.jpeg";
 import { useLanguage } from "../../i18n/LanguageContext";
 
 export function About() {
@@ -26,7 +26,8 @@ export function About() {
                   width: "100%",
                   height: "100%",
                   objectFit: "cover",
-                  objectPosition: "center",
+                  objectPosition: "center 30%",
+                  transform: "scale(1.75)",
                   filter: "saturate(0.9)",
                 }}
               />
